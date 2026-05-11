@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.0",
+    "fs": "^0.0.1-security",
+    "mongodb": "^6.17.0"
+  }
+}
